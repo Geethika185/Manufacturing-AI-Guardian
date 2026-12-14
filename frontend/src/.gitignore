@@ -1,0 +1,10 @@
+
+# Dependencies
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+
+# Environment variables
+.env
+.env.*
